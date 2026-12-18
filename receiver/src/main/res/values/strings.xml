@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RemoteLearn Receiver</string>
+    <string name="service_label">RemoteLearn – التقاط أزرار الريموت</string>
+    <string name="acc_desc">يلتقط ضغطات أزرار الريموت ويرسلها إلى تطبيق الهاتف على نفس الشبكة لتعلّمها، وينفّذ الأزرار التي يرسلها الهاتف.</string>
+</resources>
